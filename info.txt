@@ -1,1 +1,2 @@
 Lab work: Git + GitHub + Trello. Author: Serhii Byrka
+Changes made in branch_Serhii
